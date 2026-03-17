@@ -51,12 +51,15 @@
     "@types/node": "^20.10.0",
     "@vitejs/plugin-react-swc": "^3.10.2",
     "concurrently": "^9.0.1",
+    "gh-pages": "^6.3.0",
     "vite": "6.3.5"
   },
   "scripts": {
     "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
     "dev:frontend": "vite",
     "dev:backend": "npm run dev --prefix server",
-    "build": "vite build && npm run build --prefix server"
+    "build": "vite build && npm run build --prefix server",
+    "build:frontend": "vite build",
+    "deploy": "npm run build:frontend && gh-pages -d build"
   }
 }

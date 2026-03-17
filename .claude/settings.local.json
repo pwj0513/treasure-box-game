@@ -34,7 +34,10 @@
       "Bash(\"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" auth status)",
       "Bash(git init:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(\"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" repo create treasure-box-game --public --source=\"D:\\\\Claude_Workspace\\\\Lesson_Claude Code 深度應用：打造 AI 時代百倍產能的工程師工作流\\\\ch2_核心工作流\\\\claude_code_treasure_game-initial\" --push)",
+      "Bash(npm run deploy:*)",
+      "Bash(git push)"
     ]
   }
 }
